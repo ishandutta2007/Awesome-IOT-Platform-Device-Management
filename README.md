@@ -67,46 +67,46 @@ The global **IoT Device Management** market is valued at approximately **$8.8B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
+- **[Home Assistant (`home-assistant/core`)](https://github.com/home-assistant/core)** [![GitHub_Stars](https://img.shields.io/github/stars/home-assistant/core?style=social&color=white)](https://github.com/home-assistant/core/stargazers)  
   Python-based open-source home and edge automation platform supporting thousands of local IoT integrations, device state management, and automations.
 
-- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
+- **[Node-RED (`node-red/node-red`)](https://github.com/node-red/node-red)** [![GitHub_Stars](https://img.shields.io/github/stars/node-red/node-red?style=social&color=white)](https://github.com/node-red/node-red/stargazers)  
   Low-code, flow-based programming tool for wiring together IoT hardware devices, MQTT/HTTP APIs, and edge gateways.
 
-- **[ThingsBoard Community Edition (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
+- **[ThingsBoard Community Edition (`thingsboard/thingsboard`)](https://github.com/thingsboard/thingsboard)** [![GitHub_Stars](https://img.shields.io/github/stars/thingsboard/thingsboard?style=social&color=white)](https://github.com/thingsboard/thingsboard/stargazers)  
   Apache-2.0 full-featured open-source IoT platform supporting MQTT, CoAP, HTTP, and LwM2M device connectivity, visual rule engines, RPC device control, and real-time dashboards.
 
-- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
+- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub_Stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
   Apache-2.0 massively scalable, distributed MQTT 5.0 / 3.1.1 broker written in Erlang/OTP capable of handling 100M+ concurrent IoT device connections with SQL-based rule routing.
 
-- **[Eclipse Mosquitto (`eclipse-mosquitto/mosquitto`)](https://github.com/eclipse-mosquitto/mosquitto)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-mosquitto/mosquitto?style=social&color=white)](https://github.com/eclipse-mosquitto/mosquitto/stargazers)  
+- **[Eclipse Mosquitto (`eclipse-mosquitto/mosquitto`)](https://github.com/eclipse-mosquitto/mosquitto)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-mosquitto/mosquitto?style=social&color=white)](https://github.com/eclipse-mosquitto/mosquitto/stargazers)  
   EPL-2.0 lightweight, ultra-fast open-source MQTT broker written in C ideal for embedded edge gateways, Raspberry Pi nodes, and low-footprint IoT messaging.
 
-- **[NanoMQ (`nanomq/nanomq`)](https://github.com/nanomq/nanomq)** [![GitHub stars](https://img.shields.io/github/stars/nanomq/nanomq?style=social&color=white)](https://github.com/nanomq/nanomq/stargazers)  
+- **[NanoMQ (`nanomq/nanomq`)](https://github.com/nanomq/nanomq)** [![GitHub_Stars](https://img.shields.io/github/stars/nanomq/nanomq?style=social&color=white)](https://github.com/nanomq/nanomq/stargazers)  
   MIT-licensed ultra-lightweight, multi-threaded MQTT broker and messaging bus built on NNG for resource-constrained IoT edge computing platforms.
 
-- **[Magistrala / Mainflux (`absmach/magistrala`)](https://github.com/absmach/magistrala)** [![GitHub stars](https://img.shields.io/github/stars/absmach/magistrala?style=social&color=white)](https://github.com/absmach/magistrala/stargazers)  
+- **[Magistrala / Mainflux (`absmach/magistrala`)](https://github.com/absmach/magistrala)** [![GitHub_Stars](https://img.shields.io/github/stars/absmach/magistrala?style=social&color=white)](https://github.com/absmach/magistrala/stargazers)  
   Apache-2.0 cloud-native, microservice-based open-source IoT middleware written in Go supporting MQTT, HTTP, WebSocket, CoAP, fine-grained RBAC, and multi-tenant messaging.
 
-- **[SWUpdate (`sbabic/swupdate`)](https://github.com/sbabic/swupdate)** [![GitHub stars](https://img.shields.io/github/stars/sbabic/swupdate?style=social&color=white)](https://github.com/sbabic/swupdate/stargazers)  
+- **[SWUpdate (`sbabic/swupdate`)](https://github.com/sbabic/swupdate)** [![GitHub_Stars](https://img.shields.io/github/stars/sbabic/swupdate?style=social&color=white)](https://github.com/sbabic/swupdate/stargazers)  
   GPL-2.0 reliable Linux update agent for embedded systems supporting local and OTA updates, A/B partitioning, and cryptographic image verification.
 
-- **[EdgeX Foundry (`edgexfoundry/edgex-go`)](https://github.com/edgexfoundry/edgex-go)** [![GitHub stars](https://img.shields.io/github/stars/edgexfoundry/edgex-go?style=social&color=white)](https://github.com/edgexfoundry/edgex-go/stargazers)  
+- **[EdgeX Foundry (`edgexfoundry/edgex-go`)](https://github.com/edgexfoundry/edgex-go)** [![GitHub_Stars](https://img.shields.io/github/stars/edgexfoundry/edgex-go?style=social&color=white)](https://github.com/edgexfoundry/edgex-go/stargazers)  
   Apache-2.0 vendor-neutral open-source edge computing framework for industrial IoT (IIoT) providing device services (Modbus, OPC-UA, MQTT) and edge-to-cloud orchestration.
 
-- **[openBalena (`balena-io/open-balena`)](https://github.com/balena-io/open-balena)** [![GitHub stars](https://img.shields.io/github/stars/balena-io/open-balena?style=social&color=white)](https://github.com/balena-io/open-balena/stargazers)  
+- **[openBalena (`balena-io/open-balena`)](https://github.com/balena-io/open-balena)** [![GitHub_Stars](https://img.shields.io/github/stars/balena-io/open-balena?style=social&color=white)](https://github.com/balena-io/open-balena/stargazers)  
   AGPL-3.0 self-hosted open-source server infrastructure for managing fleets of balenaOS edge devices, pushing Docker container releases, and configuring fleet variables.
 
-- **[Mender (`mendersoftware/mender`)](https://github.com/mendersoftware/mender)** [![GitHub stars](https://img.shields.io/github/stars/mendersoftware/mender?style=social&color=white)](https://github.com/mendersoftware/mender/stargazers)  
+- **[Mender (`mendersoftware/mender`)](https://github.com/mendersoftware/mender)** [![GitHub_Stars](https://img.shields.io/github/stars/mendersoftware/mender?style=social&color=white)](https://github.com/mendersoftware/mender/stargazers)  
   Apache-2.0 robust Over-the-Air (OTA) software and firmware update manager for embedded Linux devices featuring atomic dual-rootfs A/B rollbacks, phased rollouts, and remote terminal access.
 
-- **[Eclipse Ditto (`eclipse-ditto/ditto`)](https://github.com/eclipse-ditto/ditto)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-ditto/ditto?style=social&color=white)](https://github.com/eclipse-ditto/ditto/stargazers)  
+- **[Eclipse Ditto (`eclipse-ditto/ditto`)](https://github.com/eclipse-ditto/ditto)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-ditto/ditto?style=social&color=white)](https://github.com/eclipse-ditto/ditto/stargazers)  
   EPL-2.0 open-source framework for building Digital Twins of IoT devices, offering state synchronization, access control, and protocol-agnostic APIs.
 
-- **[Eclipse Leshan (`eclipse-leshan/leshan`)](https://github.com/eclipse-leshan/leshan)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-leshan/leshan?style=social&color=white)](https://github.com/eclipse-leshan/leshan/stargazers)  
+- **[Eclipse Leshan (`eclipse-leshan/leshan`)](https://github.com/eclipse-leshan/leshan)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-leshan/leshan?style=social&color=white)](https://github.com/eclipse-leshan/leshan/stargazers)  
   EPL-2.0 Java-based OMA Lightweight M2M (LwM2M) client and server implementation for constrained cellular and LPWAN IoT devices.
 
-- **[Eclipse hawkBit (`eclipse-hawkbit/hawkbit`)](https://github.com/eclipse-hawkbit/hawkbit)** [![GitHub stars](https://img.shields.io/github/stars/eclipse-hawkbit/hawkbit?style=social&color=white)](https://github.com/eclipse-hawkbit/hawkbit/stargazers)  
+- **[Eclipse hawkBit (`eclipse-hawkbit/hawkbit`)](https://github.com/eclipse-hawkbit/hawkbit)** [![GitHub_Stars](https://img.shields.io/github/stars/eclipse-hawkbit/hawkbit?style=social&color=white)](https://github.com/eclipse-hawkbit/hawkbit/stargazers)  
   EPL-2.0 domain-independent back-end framework for rolling out software updates to constrained edge controllers and IoT gateways over HTTP/DDI APIs.
 
 
@@ -191,3 +191,12 @@ Thank you for exploring this curated list! If you find this repository helpful, 
 - 🍴 **Forking** and contributing new IoT platforms or open-source tools
 - 📢 **Sharing** it with your team and the IoT/IIoT community
 - ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IOT-Platform-Device-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IOT-Platform-Device-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IOT-Platform-Device-Management_growth.svg">
+  </picture>
+</a>
